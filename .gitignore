@@ -26,5 +26,5 @@ chroma_db/
 ocr_data/
 .venv-ocr/
 .pytest_cache/
-ambiguity-man/*.mp3
-ambiguity-man/*.pdf
+*.mp3
+*.pdf
