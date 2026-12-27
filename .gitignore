@@ -18,3 +18,13 @@ blob-report/
 tsconfig.tsbuildinfo
 
 /docs/
+
+# Backend (ambiguity-man)
+__pycache__/
+*.pyc
+chroma_db/
+ocr_data/
+.venv-ocr/
+.pytest_cache/
+ambiguity-man/*.mp3
+ambiguity-man/*.pdf
